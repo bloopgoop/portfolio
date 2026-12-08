@@ -1,0 +1,160 @@
+/* Declare fonts */
+@font-face {
+  font-family: JetBrainsMono;
+  src:
+    url(../fonts/JetBrainsMono-Regular.woff2) format("woff2"),
+    url(../fonts/JetBrainsMono-Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: JetBrainsMono;
+  src:
+    url(../fonts/JetBrainsMono-Italic.woff2) format("woff2"),
+    url(../fonts/JetBrainsMono-Italic.ttf) format("truetype");
+  font-weight: 400;
+  font-display: swap;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: GeneralSans-Variable;
+  src:
+    url(../fonts/GeneralSans-Variable.woff2) format("woff2"),
+    url(../fonts/GeneralSans-Variable.ttf) format("truetype");
+  font-weight: 200 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: GeneralSans-Variable;
+  src:
+    url(../fonts/GeneralSans-VariableItalic.woff2) format("woff2"),
+    url(../fonts/GeneralSans-VariableItalic.ttf) format("truetype");
+  font-weight: 200 700;
+  font-display: swap;
+  font-style: italic;
+}
+
+/* Reset CSS */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+*,
+:before,
+:after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: currentColor;
+}
+
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  -o-tab-size: 4;
+  tab-size: 4;
+  font-family:
+    GeneralSans-Variable,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    Segoe UI,
+    Roboto,
+    Helvetica Neue,
+    Arial,
+    Noto Sans,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    Segoe UI Symbol,
+    "Noto Color Emoji";
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  background-color: rgb(40 40 40);
+  color: rgb(242 242 242);
+}
+
+body {
+  color-scheme: light dark;
+  font-family: GeneralSans-Variable, system-ui, sans-serif;
+  max-width: 76ch;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+h1 {
+  font-family: "JetBrainsMono";
+  line-height: 1.2;
+  font-size: 20px;
+}
+.section-heading {
+  margin-block: 2.5rem 1rem;
+  font-size: 20px;
+}
+
+a {
+  color: LinkText;
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+nav,
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.projects,
+.contact-links {
+  list-style: none;
+  padding: 0;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 2rem 1.5rem;
+}
+
+.projects img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.projects h3 {
+  margin-block: 0.75rem 0.25rem;
+}
+
+.projects p {
+  margin-block: 0;
+  font-size: 16px;
+}
+
+footer {
+  margin-block-start: 3rem;
+}
+
+@media (max-width: 36rem) {
+  body {
+    padding-block: 2rem;
+  }
+}
